@@ -70,15 +70,19 @@ Klebsiella-pneumoniae-pangenome-phylogenomics/
 ├── README.md
 │
 ├── scripts/
-    └── download_reads.sh
-    └── qc_reads.sh
-    └── assemble_spades.sh
-    └── qc_assemblies_quast.sh
-    └── kleborate_script.sh
-    └── prokka_script.sh
-    └── panaroo_script.sh
-    └── iqtree_script.sh
- 
+│   ├── download_reads.sh
+│   ├── qc_reads.sh
+│   ├── assemble_spades.sh
+│   ├── qc_assemblies_quast.sh
+│   ├── kleborate_script.sh
+│   ├── prokka_script.sh
+│   ├── panaroo_script.sh
+│   └── iqtree_script.sh
+│
+├── python_scripts/
+│   ├── amr_heatmap.py
+│   └── virulence_heatmap.py
+│
 ├── docs/
 │   └── analysis_notes.md
 │
